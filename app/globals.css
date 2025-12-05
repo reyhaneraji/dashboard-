@@ -1,0 +1,7 @@
+/* Preflight (جایگزین tailwind base) */
+@import "tailwindcss/preflight";
+
+/* Utilities */
+@import "tailwindcss/utilities";
+
+/* اگر تم می‌خوای اینجا اضافه کن، فعلاً لازم نیست */
